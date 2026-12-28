@@ -1,1983 +1,968 @@
 [
     {
-        "canal": "13de.ar",
-        "evento": "Cucinare",
-        "hora_inicio": "07:15",
-        "hora_fin": "08:00",
-        "progreso": 5
+        "canal": "24/7CanaldeNoticias.ar",
+        "evento": "Entretiempo",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "progreso": 93
     },
     {
-        "canal": "24/7canaldenoticias.ar",
-        "evento": "La mañana es de la primera",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
+        "canal": "A24.ar",
+        "evento": "Hora crítica en A24",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "progreso": 93
     },
     {
-        "canal": "a&enorth.ar",
-        "evento": "El acosador nocturno",
-        "hora_inicio": "06:35",
-        "hora_fin": "08:00",
-        "progreso": 49
+        "canal": "AMC.ar",
+        "evento": "Ad Astra: hacia las estrellas",
+        "hora_inicio": "17:35",
+        "hora_fin": "19:50",
+        "progreso": 12
     },
     {
-        "canal": "a24.ar",
-        "evento": "Otra mañana",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
+        "canal": "AmericaSports.ar",
+        "evento": "País productivo",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:00",
+        "progreso": 73
     },
     {
-        "canal": "adrenalinasportsnetwork.ar",
-        "evento": "La guarida del Mostro",
-        "hora_inicio": "06:35",
-        "hora_fin": "07:30",
-        "progreso": 77
-    },
-    {
-        "canal": "adultswim.ar",
-        "evento": "Young Justice",
-        "hora_inicio": "07:10",
-        "hora_fin": "07:34",
-        "progreso": 30
-    },
-    {
-        "canal": "amc.ar",
-        "evento": "Infomerciales",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "amcseries.ar",
-        "evento": "The Terror",
-        "hora_inicio": "06:45",
-        "hora_fin": "07:55",
-        "progreso": 46
-    },
-    {
-        "canal": "america24.ar",
-        "evento": "Otra mañana",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
-    },
-    {
-        "canal": "americasports.ar",
-        "evento": "Medical Hair TV",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "américatv.ar",
-        "evento": "Arriba América",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:00",
-        "progreso": 64
-    },
-    {
-        "canal": "animalplanet.ar",
-        "evento": "Guaridas con estilo",
-        "hora_inicio": "06:47",
-        "hora_fin": "07:34",
-        "progreso": 64
-    },
-    {
-        "canal": "antena3.ar",
-        "evento": "Espejo público",
-        "hora_inicio": "04:55",
-        "hora_fin": "09:20",
-        "progreso": 53
-    },
-    {
-        "canal": "antena3internacional.ar",
-        "evento": "Espejo público",
-        "hora_inicio": "04:00",
-        "hora_fin": "09:00",
-        "progreso": 65
-    },
-    {
-        "canal": "argentina12.ar",
-        "evento": "A las 7 con Fernando",
-        "hora_inicio": "07:00",
-        "hora_fin": "10:00",
+        "canal": "AmericaTV.ar",
+        "evento": "América noticias",
+        "hora_inicio": "17:45",
+        "hora_fin": "19:00",
         "progreso": 9
     },
     {
-        "canal": "argentinisima.ar",
-        "evento": "Argentinísima",
-        "hora_inicio": "06:00",
-        "hora_fin": "09:00",
-        "progreso": 42
+        "canal": "AnimalPlanet.ar",
+        "evento": "Guardianes al rescate",
+        "hora_inicio": "17:33",
+        "hora_fin": "18:20",
+        "progreso": 40
     },
     {
-        "canal": "argentinísimasatelital.ar",
+        "canal": "ArgentinisimaSatelital.ar",
         "evento": "Argentinisima satelital",
-        "hora_inicio": "06:00",
-        "hora_fin": "09:00",
-        "progreso": 42
+        "hora_inicio": "15:00",
+        "hora_fin": "18:00",
+        "progreso": 95
     },
     {
-        "canal": "arirang.ar",
-        "evento": "Regional Tastes",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
+        "canal": "Atreseries.ar",
+        "evento": "Amar es para siempre",
+        "hora_inicio": "17:41",
+        "hora_fin": "18:49",
+        "progreso": 16
     },
     {
-        "canal": "atrescine.ar",
-        "evento": "El detective y la muerte",
-        "hora_inicio": "05:40",
-        "hora_fin": "07:30",
-        "progreso": 88
-    },
-    {
-        "canal": "atreseries.ar",
-        "evento": "Aquí no hay quien viva",
-        "hora_inicio": "06:37",
-        "hora_fin": "08:00",
-        "progreso": 48
-    },
-    {
-        "canal": "axn.ar",
+        "canal": "AXN.ar",
         "evento": "S.W.A.T.",
-        "hora_inicio": "07:00",
-        "hora_fin": "10:00",
-        "progreso": 9
-    },
-    {
-        "canal": "azcorazón.ar",
-        "evento": "Los Rey",
-        "hora_inicio": "07:12",
-        "hora_fin": "08:00",
-        "progreso": 11
-    },
-    {
-        "canal": "babytv.ar",
-        "evento": "Mini matinee y otras historias",
-        "hora_inicio": "07:15",
-        "hora_fin": "07:21",
-        "progreso": 39
-    },
-    {
-        "canal": "bbcnews.ar",
-        "evento": "BBC News",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "bitme.ar",
-        "evento": "Dragon Ball GT",
-        "hora_inicio": "07:05",
-        "hora_fin": "08:00",
-        "progreso": 22
-    },
-    {
-        "canal": "bloomberg.ar",
-        "evento": "Bloomberg Brief",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "bloombergtv.ar",
-        "evento": "Bloomberg Primer",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "c5n.ar",
-        "evento": "Mañanas argentinas",
-        "hora_inicio": "06:30",
-        "hora_fin": "10:00",
-        "progreso": 22
-    },
-    {
-        "canal": "canal(á).ar",
-        "evento": "Especiales canal (á)",
-        "hora_inicio": "06:30",
-        "hora_fin": "07:30",
-        "progreso": 78
-    },
-    {
-        "canal": "canal10.ar",
-        "evento": "Ahora noticias matinal",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "canal12.ar",
-        "evento": "Arriba Córdoba",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "canal13.ar",
-        "evento": "Arriba argentinos",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "canal13satelital.ar",
-        "evento": "Arriba argentinos",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "canal20.ar",
-        "evento": "Información zonal y regional",
-        "hora_inicio": "04:00",
-        "hora_fin": "08:00",
-        "progreso": 82
-    },
-    {
-        "canal": "canal26.ar",
-        "evento": "El pulso",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:00",
-        "progreso": 64
-    },
-    {
-        "canal": "canal4montecarlo.ar",
-        "evento": "Teledía Noticias",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "canal9.ar",
-        "evento": "TL 9 al amanecer",
-        "hora_inicio": "07:00",
-        "hora_fin": "10:30",
-        "progreso": 8
-    },
-    {
-        "canal": "canaldelaciudad.ar",
-        "evento": "Siempre a tiempo",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "canaldhe.ar",
-        "evento": "Becky",
-        "hora_inicio": "06:20",
-        "hora_fin": "08:00",
-        "progreso": 57
-    },
-    {
-        "canal": "canalfoxcentral.ar",
-        "evento": "Fuera del aire",
-        "hora_inicio": "07:03",
-        "hora_fin": "11:00",
-        "progreso": 6
-    },
-    {
-        "canal": "canalinfantil.ar",
-        "evento": "SIGN OFF",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
-    },
-    {
-        "canal": "canalluz.ar",
-        "evento": "Esperanza en la ciudad",
-        "hora_inicio": "06:30",
-        "hora_fin": "07:30",
-        "progreso": 78
-    },
-    {
-        "canal": "canalorbe21.ar",
-        "evento": "Poliedro Latinoamericano",
-        "hora_inicio": "05:30",
-        "hora_fin": "08:00",
-        "progreso": 71
-    },
-    {
-        "canal": "canalrural.ar",
-        "evento": "Noticiero primera edición",
-        "hora_inicio": "06:30",
-        "hora_fin": "10:00",
-        "progreso": 22
-    },
-    {
-        "canal": "canalsony.ar",
-        "evento": "Canal no disponible",
-        "hora_inicio": "07:00",
-        "hora_fin": "11:00",
-        "progreso": 7
-    },
-    {
-        "canal": "canalu.ar",
-        "evento": "Audio radio universidad",
-        "hora_inicio": "00:00",
-        "hora_fin": "11:00",
-        "progreso": 66
-    },
-    {
-        "canal": "canalvascoetbsat.ar",
-        "evento": "Será anunciado",
-        "hora_inicio": "06:35",
-        "hora_fin": "10:35",
-        "progreso": 17
-    },
-    {
-        "canal": "canalá.ar",
-        "evento": "Canal (á) - Especiales 30 años",
-        "hora_inicio": "06:30",
-        "hora_fin": "07:30",
-        "progreso": 78
-    },
-    {
-        "canal": "caracolinternational.ar",
-        "evento": "Día a día I",
-        "hora_inicio": "07:15",
-        "hora_fin": "07:30",
-        "progreso": 15
-    },
-    {
-        "canal": "cartoonnetwork.ar",
-        "evento": "Los Jóvenes Titanes en acción",
-        "hora_inicio": "07:11",
-        "hora_fin": "07:24",
-        "progreso": 49
-    },
-    {
-        "canal": "cgtnespañol.ar",
-        "evento": "El Proyector",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:45",
-        "progreso": 38
-    },
-    {
-        "canal": "cinear.ar",
-        "evento": "López",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:00",
-        "progreso": 64
-    },
-    {
-        "canal": "cinecanal.ar",
-        "evento": "Henry y Klauss: maestros de la magia",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:52",
-        "progreso": 15
-    },
-    {
-        "canal": "cinelatino.ar",
-        "evento": "El inmigrante",
-        "hora_inicio": "06:05",
-        "hora_fin": "07:25",
-        "progreso": 90
-    },
-    {
-        "canal": "cinemax.ar",
-        "evento": "La noche del demonio: La última llave",
-        "hora_inicio": "06:25",
-        "hora_fin": "08:09",
-        "progreso": 50
-    },
-    {
-        "canal": "cinemaxsur.ar",
-        "evento": "Van Helsing, cazador de monstruos",
-        "hora_inicio": "06:47",
-        "hora_fin": "08:57",
-        "progreso": 23
-    },
-    {
-        "canal": "ciudadmagazine.ar",
-        "evento": "Construyendo sueños TV",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "clubmtv.ar",
-        "evento": "Channel No Longer Available",
-        "hora_inicio": "07:00",
-        "hora_fin": "11:00",
-        "progreso": 7
-    },
-    {
-        "canal": "cmcanaldelamusica.ar",
-        "evento": "Especiales",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "cnn.ar",
-        "evento": "CNN Newsroom with Polo Sandoval",
-        "hora_inicio": "06:00",
-        "hora_fin": "11:30",
-        "progreso": 23
-    },
-    {
-        "canal": "cnnchile.ar",
-        "evento": "CNN AM",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "cnnenespanollatinamerica.ar",
-        "evento": "SIGN OFF",
-        "hora_inicio": "04:00",
-        "hora_fin": "08:00",
-        "progreso": 82
-    },
-    {
-        "canal": "cnnenespañol.ar",
-        "evento": "Showbiz",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "cnnilatinamerica.ar",
-        "evento": "CNN Newsroom",
-        "hora_inicio": "06:30",
-        "hora_fin": "08:00",
-        "progreso": 52
-    },
-    {
-        "canal": "cnnispanish.ar",
-        "evento": "CNN Headline Express",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "comedycentral.ar",
-        "evento": "Idiotas por accidente",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:25",
-        "progreso": 69
-    },
-    {
-        "canal": "conexióneducativa.ar",
-        "evento": "Conexión educativa",
-        "hora_inicio": "06:00",
-        "hora_fin": "09:00",
-        "progreso": 42
-    },
-    {
-        "canal": "construirtv.ar",
-        "evento": "Iberoamérica en órbita",
-        "hora_inicio": "06:30",
-        "hora_fin": "07:30",
-        "progreso": 78
-    },
-    {
-        "canal": "cronica.ar",
-        "evento": "La primera",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:00",
-        "progreso": 64
-    },
-    {
-        "canal": "cronicatv.ar",
-        "evento": "La primera",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:00",
-        "progreso": 64
-    },
-    {
-        "canal": "daystarespañol.ar",
-        "evento": "El cielo en la Tierra",
-        "hora_inicio": "06:30",
-        "hora_fin": "07:30",
-        "progreso": 78
-    },
-    {
-        "canal": "deportv.ar",
-        "evento": "DeporTV",
-        "hora_inicio": "06:00",
-        "hora_fin": "12:00",
-        "progreso": 21
-    },
-    {
-        "canal": "dhe.ar",
-        "evento": "Becky",
-        "hora_inicio": "06:20",
-        "hora_fin": "08:00",
-        "progreso": 57
-    },
-    {
-        "canal": "discovery.ar",
-        "evento": "Mexicánicos",
-        "hora_inicio": "06:40",
-        "hora_fin": "07:25",
-        "progreso": 83
-    },
-    {
-        "canal": "discoverychannel.ar",
-        "evento": "Mexicánicos",
-        "hora_inicio": "06:44",
-        "hora_fin": "07:28",
-        "progreso": 75
-    },
-    {
-        "canal": "discoveryhome&health.ar",
-        "evento": "Sala de emergencias: historias inéditas",
-        "hora_inicio": "06:50",
-        "hora_fin": "07:40",
-        "progreso": 54
-    },
-    {
-        "canal": "discoverykids.ar",
-        "evento": "Mini Beat Power Rockers",
-        "hora_inicio": "07:09",
-        "hora_fin": "07:34",
-        "progreso": 33
-    },
-    {
-        "canal": "discoveryscience.ar",
-        "evento": "Casos médicos",
-        "hora_inicio": "07:12",
-        "hora_fin": "08:00",
-        "progreso": 11
-    },
-    {
-        "canal": "discoverytheater.ar",
-        "evento": "Hoteles: secretos y leyendas",
-        "hora_inicio": "07:12",
-        "hora_fin": "08:00",
-        "progreso": 11
-    },
-    {
-        "canal": "discoveryturbo.ar",
-        "evento": "Al estilo Kindig: el entrenamiento",
-        "hora_inicio": "06:37",
-        "hora_fin": "07:22",
-        "progreso": 89
-    },
-    {
-        "canal": "discoveryworld.ar",
-        "evento": "Tocinolandia",
-        "hora_inicio": "07:12",
-        "hora_fin": "07:36",
-        "progreso": 22
-    },
-    {
-        "canal": "disneychannel.ar",
-        "evento": "Star vs. Las fuerzas del mal",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:27",
-        "progreso": 64
-    },
-    {
-        "canal": "disneyjunior.ar",
-        "evento": "La casa de Mickey Mouse de Disney",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "dnews.ar",
-        "evento": "Recap 2026: Venezuela",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "dnudisneychannel.ar",
-        "evento": "Canal no disponible",
-        "hora_inicio": "04:00",
-        "hora_fin": "08:00",
-        "progreso": 82
-    },
-    {
-        "canal": "dnufx.ar",
-        "evento": "Canal no disponible",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
-    },
-    {
-        "canal": "dumdum.ar",
-        "evento": "Brincando com Caetano e Vicente",
-        "hora_inicio": "07:15",
-        "hora_fin": "07:25",
-        "progreso": 23
-    },
-    {
-        "canal": "dwenespañol.ar",
-        "evento": "Zona docu",
-        "hora_inicio": "07:15",
-        "hora_fin": "08:00",
-        "progreso": 5
-    },
-    {
-        "canal": "e!entertainmenttv.ar",
-        "evento": "Love Island",
-        "hora_inicio": "06:40",
-        "hora_fin": "07:50",
-        "progreso": 53
-    },
-    {
-        "canal": "e!tvlatinamericaandes.ar",
-        "evento": "Love Island",
-        "hora_inicio": "06:40",
-        "hora_fin": "07:50",
-        "progreso": 53
-    },
-    {
-        "canal": "elcanaldelamúsica.ar",
-        "evento": "TBT - Hits inolvidables",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "elgaragetv.ar",
-        "evento": "Autos y lugares",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "elgourmet.ar",
-        "evento": "Infomerciales",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "elnueve.ar",
-        "evento": "TL 9 al amanecer",
-        "hora_inicio": "07:00",
-        "hora_fin": "10:30",
-        "progreso": 8
-    },
-    {
-        "canal": "eltrece.ar",
-        "evento": "Arriba argentinos",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "eltreceinternacional.ar",
-        "evento": "Arriba argentinos",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "encuentro.ar",
-        "evento": "Equilibrios, parques nacionales",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "enlacetv.ar",
-        "evento": "Aquí entre nos",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "espn.ar",
-        "evento": "Fase de grupos: E, F, G y H",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "espn2.ar",
-        "evento": "Crystal Palace vs. Arsenal",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "espn2argentina.ar",
-        "evento": "El show de la CONMEBOL",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "espn4.ar",
-        "evento": "La Natividad-La Dolfina vs. La Hache",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:00",
-        "progreso": 64
-    },
-    {
-        "canal": "espn4méxico.ar",
-        "evento": "PaddleSmash World Championship",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "espn4sur.ar",
-        "evento": "Polo",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:00",
-        "progreso": 64
-    },
-    {
-        "canal": "espn5.ar",
-        "evento": "Tenis US Open 2026",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "espn5centroamérica.ar",
-        "evento": "Fútbol Copa Centroamericana Concacaf",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "espn6.ar",
-        "evento": "Fútbol Americano NFL",
-        "hora_inicio": "07:00",
-        "hora_fin": "10:00",
-        "progreso": 9
-    },
-    {
-        "canal": "espnpremiumargentina.ar",
-        "evento": "Fútbol Argentino Primera División",
-        "hora_inicio": "06:10",
-        "hora_fin": "08:00",
-        "progreso": 61
-    },
-    {
-        "canal": "eurochannel.ar",
-        "evento": "Le Diable de Venise",
-        "hora_inicio": "07:10",
-        "hora_fin": "08:40",
-        "progreso": 8
-    },
-    {
-        "canal": "euronews.ar",
-        "evento": "News",
-        "hora_inicio": "07:12",
-        "hora_fin": "07:30",
-        "progreso": 29
-    },
-    {
-        "canal": "europaeuropa.ar",
-        "evento": "El comisario Montalbano",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:50",
-        "progreso": 70
-    },
-    {
-        "canal": "ewtn.ar",
-        "evento": "Informe Pro Vida",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "ewtnlatinamerica.ar",
-        "evento": "Informe provida",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "exitosa.ar",
-        "evento": "Exitosa Perú",
-        "hora_inicio": "07:00",
-        "hora_fin": "10:00",
-        "progreso": 9
-    },
-    {
-        "canal": "film&arts.ar",
-        "evento": "El show de Graham Norton",
-        "hora_inicio": "06:35",
-        "hora_fin": "07:30",
-        "progreso": 77
-    },
-    {
-        "canal": "foodnetwork.ar",
-        "evento": "El mejor pastelero",
-        "hora_inicio": "07:04",
-        "hora_fin": "07:49",
-        "progreso": 29
-    },
-    {
-        "canal": "foodnetworklatam.ar",
-        "evento": "SIGN OFF",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
-    },
-    {
-        "canal": "foxnews.ar",
-        "evento": "FOX & Friends First",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "foxnewschannel.ar",
-        "evento": "FOX & Friends First",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "foxsports.ar",
-        "evento": "Viking (Nor) vs. Feyenoord (Ned)",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "foxsports2.ar",
-        "evento": "Leyendas del rugby",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "foxsports3.ar",
-        "evento": "Red Bull Kayaking: Wild Waters - Nouria Newman Pioneering",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:30",
-        "progreso": 19
-    },
-    {
-        "canal": "foxsportsconosur.ar",
-        "evento": "Stuttgart (Ale) vs. LOSC Lille (Fra)",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "foxsportslatampremium.ar",
-        "evento": "Independiente vs. Newell's",
-        "hora_inicio": "06:10",
-        "hora_fin": "08:00",
-        "progreso": 61
-    },
-    {
-        "canal": "foxsportslatinamerica.ar",
-        "evento": "SIGN OFF",
-        "hora_inicio": "00:00",
-        "hora_fin": "08:00",
-        "progreso": 91
-    },
-    {
-        "canal": "foxsportspremium.ar",
-        "evento": "Independiente vs. Newell's",
-        "hora_inicio": "06:10",
-        "hora_fin": "08:00",
-        "progreso": 61
-    },
-    {
-        "canal": "france24.ar",
-        "evento": "Reporteros",
-        "hora_inicio": "07:15",
-        "hora_fin": "07:30",
-        "progreso": 15
-    },
-    {
-        "canal": "france24enespañol.ar",
-        "evento": "En primera plana",
-        "hora_inicio": "07:16",
-        "hora_fin": "07:30",
-        "progreso": 9
-    },
-    {
-        "canal": "france24español.ar",
-        "evento": "Reporteros",
-        "hora_inicio": "07:15",
-        "hora_fin": "07:30",
-        "progreso": 15
-    },
-    {
-        "canal": "fx.ar",
-        "evento": "The Amazing Race",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:03",
-        "progreso": 27
-    },
-    {
-        "canal": "galiciatv.ar",
-        "evento": "Cos pés na terra",
-        "hora_inicio": "06:30",
-        "hora_fin": "07:30",
-        "progreso": 78
-    },
-    {
-        "canal": "galiciatvamerica.ar",
-        "evento": "Latitude galega",
-        "hora_inicio": "06:50",
-        "hora_fin": "07:39",
-        "progreso": 55
-    },
-    {
-        "canal": "garagetv.ar",
-        "evento": "Franky Mostro",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "golden.ar",
-        "evento": "Enamorarse",
-        "hora_inicio": "05:47",
-        "hora_fin": "07:37",
-        "progreso": 82
-    },
-    {
-        "canal": "goldenedge.ar",
-        "evento": "Daredevil",
-        "hora_inicio": "06:11",
-        "hora_fin": "08:00",
-        "progreso": 60
-    },
-    {
-        "canal": "goldenplus.ar",
-        "evento": "Los ilusionistas 2",
-        "hora_inicio": "06:43",
-        "hora_fin": "08:43",
-        "progreso": 28
-    },
-    {
-        "canal": "golfchannel.ar",
-        "evento": "Final Round",
-        "hora_inicio": "05:00",
-        "hora_fin": "08:00",
-        "progreso": 76
-    },
-    {
-        "canal": "h2history.ar",
-        "evento": "Canal no disponible",
-        "hora_inicio": "04:00",
-        "hora_fin": "08:00",
-        "progreso": 82
-    },
-    {
-        "canal": "hapsatv.ar",
-        "evento": "Turf en vivo - Palermo, San Isidro y La Plata",
-        "hora_inicio": "04:00",
-        "hora_fin": "08:00",
-        "progreso": 82
-    },
-    {
-        "canal": "hbo.ar",
-        "evento": "Hechizo de amor: La magia continúa",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:16",
-        "progreso": 56
-    },
-    {
-        "canal": "hbo2.ar",
-        "evento": "Capitán Phillips",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:20",
-        "progreso": 55
-    },
-    {
-        "canal": "hbofamily.ar",
-        "evento": "Cigüeñas: la historia que no te contaron",
-        "hora_inicio": "05:58",
-        "hora_fin": "07:27",
-        "progreso": 89
-    },
-    {
-        "canal": "hbolatinowest.ar",
-        "evento": "Harry Potter and the Philosopher's Stone",
-        "hora_inicio": "06:18",
-        "hora_fin": "07:24",
-        "progreso": 89
-    },
-    {
-        "canal": "hbomundi.ar",
-        "evento": "La boda de mi ex",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:26",
-        "progreso": 89
-    },
-    {
-        "canal": "hbooeste.ar",
-        "evento": "Tenet",
-        "hora_inicio": "06:27",
-        "hora_fin": "09:00",
-        "progreso": 32
-    },
-    {
-        "canal": "hboplus.ar",
-        "evento": "Anatema",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:34",
-        "progreso": 82
-    },
-    {
-        "canal": "hbopluseste.ar",
-        "evento": "Anatéma",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:34",
-        "progreso": 82
-    },
-    {
-        "canal": "hbopluspanamericano.ar",
-        "evento": "Anatéma",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:34",
-        "progreso": 82
-    },
-    {
-        "canal": "hbopop.ar",
-        "evento": "¡Sí, señor!",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:51",
-        "progreso": 69
-    },
-    {
-        "canal": "hbosignature.ar",
-        "evento": "Love to Love You, Donna Summer",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:53",
+        "hora_inicio": "17:25",
+        "hora_fin": "18:25",
+        "progreso": 45
+    },
+    {
+        "canal": "BabyTV.ar",
+        "evento": "Choopies y otras historias",
+        "hora_inicio": "17:48",
+        "hora_fin": "17:54",
         "progreso": 68
     },
     {
-        "canal": "hboxtreme.ar",
-        "evento": "Diamante de sangre",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:23",
-        "progreso": 54
-    },
-    {
-        "canal": "hboxtremepanamericano.ar",
-        "evento": "Diamante de sangre",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:23",
-        "progreso": 54
-    },
-    {
-        "canal": "hgtv.ar",
-        "evento": "Nuestro hogar frente al lago: renovación",
-        "hora_inicio": "07:04",
-        "hora_fin": "07:49",
-        "progreso": 29
-    },
-    {
-        "canal": "hispantv.ar",
-        "evento": "Dice Israel",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:54",
-        "progreso": 32
-    },
-    {
-        "canal": "history.ar",
-        "evento": "Lo mejor de El precio de la historia",
-        "hora_inicio": "06:47",
-        "hora_fin": "07:34",
-        "progreso": 64
-    },
-    {
-        "canal": "history2.ar",
-        "evento": "Boys Toys",
-        "hora_inicio": "06:55",
-        "hora_fin": "07:18",
-        "progreso": 97
-    },
-    {
-        "canal": "holatv.ar",
-        "evento": "El clóset de",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "htv.ar",
-        "evento": "HTV",
-        "hora_inicio": "02:00",
-        "hora_fin": "10:00",
-        "progreso": 66
-    },
-    {
-        "canal": "htvmusicaondemand.ar",
-        "evento": "HTV Musica On Demand",
-        "hora_inicio": "07:00",
-        "hora_fin": "11:00",
-        "progreso": 7
-    },
-    {
-        "canal": "hustlertv.ar",
-        "evento": "Labios de niñera candente",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:30",
-        "progreso": 85
-    },
-    {
-        "canal": "id.ar",
-        "evento": "Revista People investiga sobreviviendo al asesino",
-        "hora_inicio": "07:13",
-        "hora_fin": "08:00",
-        "progreso": 9
-    },
-    {
-        "canal": "investigationdiscovery.ar",
-        "evento": "Secretos del pantano",
-        "hora_inicio": "06:46",
-        "hora_fin": "07:32",
-        "progreso": 68
-    },
-    {
-        "canal": "ivcnet.ar",
-        "evento": "El recetario de Sumito",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "jazeera.al",
-        "evento": "Programme",
-        "hora_inicio": "07:05",
-        "hora_fin": "08:00",
-        "progreso": 22
-    },
-    {
-        "canal": "jazeeraal.al",
-        "evento": "News hour",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "lasestrellas.ar",
-        "evento": "Mujer, casos de la vida real",
-        "hora_inicio": "06:20",
-        "hora_fin": "08:10",
-        "progreso": 52
-    },
-    {
-        "canal": "lasestrellasinternacional.ar",
-        "evento": "Mujer, casos de la vida real",
-        "hora_inicio": "06:15",
-        "hora_fin": "08:00",
-        "progreso": 59
-    },
-    {
-        "canal": "lnplus.ar",
-        "evento": "Mañana mías",
-        "hora_inicio": "07:00",
-        "hora_fin": "10:00",
-        "progreso": 9
-    },
-    {
-        "canal": "lovenature.ar",
-        "evento": "Un año salvaje en la Tierra",
-        "hora_inicio": "07:05",
-        "hora_fin": "08:00",
-        "progreso": 22
-    },
-    {
-        "canal": "maxup.ar",
-        "evento": "SIGN OFF",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
-    },
-    {
-        "canal": "metro.ar",
-        "evento": "Total Care Artris",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "mtv.ar",
-        "evento": "Jersey Shore: vacaciones en familia",
-        "hora_inicio": "06:40",
-        "hora_fin": "07:25",
-        "progreso": 83
-    },
-    {
-        "canal": "mtv00s.ar",
-        "evento": "Canal no disponible",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
-    },
-    {
-        "canal": "mtvclassic.ar",
-        "evento": "90s Nation",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "mtvlive.ar",
-        "evento": "Rock.Alt.Indie",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:30",
-        "progreso": 51
-    },
-    {
-        "canal": "musictop.ar",
-        "evento": "MusicTop",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "máschic.ar",
-        "evento": "Kevin Can F**k Himself",
-        "hora_inicio": "07:15",
-        "hora_fin": "08:10",
-        "progreso": 4
-    },
-    {
-        "canal": "nacióndeportes.ar",
-        "evento": "Noticiero",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "nacióndeportes2.ar",
-        "evento": "Fútbol Rápido MASL",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:30",
-        "progreso": 51
-    },
-    {
-        "canal": "nationalgeographic.ar",
-        "evento": "Tesoros perdidos de Egipto",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:12",
-        "progreso": 24
-    },
-    {
-        "canal": "nationalgeokids.ar",
-        "evento": "Fuera del aire",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
-    },
-    {
-        "canal": "nbatv.ar",
-        "evento": "Full Court",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "nbatvinternationalspanish.ar",
-        "evento": "Full Court",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "nettv.ar",
-        "evento": "Hair Recovery",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "network.us",
-        "evento": "Law & Order: Special Victims Unit",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "nhkworldpremium.ar",
-        "evento": "Songs of Our Generation",
-        "hora_inicio": "23:45",
-        "hora_fin": "11:45",
-        "progreso": 62
-    },
-    {
-        "canal": "nick.ar",
-        "evento": "The Loud House",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:25",
-        "progreso": 69
-    },
-    {
-        "canal": "nickjr.ar",
-        "evento": "Las pistas de Blue y tú",
-        "hora_inicio": "07:05",
-        "hora_fin": "07:25",
-        "progreso": 61
-    },
-    {
-        "canal": "nickmusic.ar",
-        "evento": "Canal no disponible",
-        "hora_inicio": "04:00",
-        "hora_fin": "08:00",
-        "progreso": 82
-    },
-    {
-        "canal": "nuevotiempo.ar",
-        "evento": "Libertad sin límites",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "pakapaka.ar",
-        "evento": "Petit",
-        "hora_inicio": "07:15",
-        "hora_fin": "07:30",
-        "progreso": 15
-    },
-    {
-        "canal": "paramount.ar",
-        "evento": "Canal no disponible",
-        "hora_inicio": "05:00",
-        "hora_fin": "09:00",
-        "progreso": 57
-    },
-    {
-        "canal": "pasiones.ar",
-        "evento": "Tres hermanas",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "pasionestvlatinamerica.ar",
-        "evento": "Tres hermanas",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "pelicula.de",
-        "evento": "Los japoneses no esperan",
-        "hora_inicio": "07:13",
-        "hora_fin": "08:39",
-        "progreso": 5
-    },
-    {
-        "canal": "penthouse.ar",
-        "evento": "Amateur, c... por la web",
-        "hora_inicio": "06:52",
-        "hora_fin": "08:18",
-        "progreso": 29
-    },
-    {
-        "canal": "penthousegold.ar",
-        "evento": "My Neighbor Swallows",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:34",
-        "progreso": 82
-    },
-    {
-        "canal": "playboy.ar",
-        "evento": "¿Te gusta, papi?",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:30",
-        "progreso": 85
-    },
-    {
-        "canal": "playboylatinamerica.ar",
-        "evento": "Sorority Latina Amateurs",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:30",
-        "progreso": 85
-    },
-    {
-        "canal": "playboytvlatinamerica.ar",
-        "evento": "Sorority Latina Amateurs",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:30",
-        "progreso": 85
-    },
-    {
-        "canal": "plus.ve",
-        "evento": "¿Quién tiene la razón?",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "pxsports.ar",
-        "evento": "Gearing Up",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "quiero.ar",
-        "evento": "Estado de ánimo",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "quieromúsicaenmiidioma.ar",
-        "evento": "Estado de ánimo",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "raiinternational.ar",
-        "evento": "Storie italiane",
-        "hora_inicio": "05:45",
-        "hora_fin": "07:45",
-        "progreso": 76
-    },
-    {
-        "canal": "raiinternationalspanish.ar",
-        "evento": "Storie italiane",
-        "hora_inicio": "05:45",
-        "hora_fin": "07:45",
-        "progreso": 76
-    },
-    {
-        "canal": "raiitalia.ar",
-        "evento": "Storie italiane",
-        "hora_inicio": "05:45",
-        "hora_fin": "07:45",
-        "progreso": 76
-    },
-    {
-        "canal": "rt.ar",
-        "evento": "CrossTalk",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "rtenespañol.ar",
-        "evento": "Hermandad ortodoxa rusa: La historia de Román de Burundi",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "rtpmundo.ar",
-        "evento": "Artes do Mar",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:25",
-        "progreso": 69
-    },
-    {
-        "canal": "russiatoday.ar",
-        "evento": "Hermandad ortodoxa rusa: la historia de Román de Burundi",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "sbt.ar",
-        "evento": "Se Liga Brasil",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:30",
-        "progreso": 51
-    },
-    {
-        "canal": "set.ar",
-        "evento": "C.I.D.",
-        "hora_inicio": "06:30",
-        "hora_fin": "07:30",
-        "progreso": 78
-    },
-    {
-        "canal": "sony.ar",
-        "evento": "The Good Doctor",
-        "hora_inicio": "07:00",
-        "hora_fin": "10:00",
-        "progreso": 9
-    },
-    {
-        "canal": "sonymoviechannel.ar",
-        "evento": "The Tall T",
-        "hora_inicio": "06:56",
-        "hora_fin": "08:22",
-        "progreso": 24
-    },
-    {
-        "canal": "sonymovies.ar",
-        "evento": "Casados con hijos México",
-        "hora_inicio": "07:05",
-        "hora_fin": "07:30",
-        "progreso": 49
-    },
-    {
-        "canal": "space.ar",
-        "evento": "El mafioso, el policía, el demonio",
-        "hora_inicio": "06:20",
-        "hora_fin": "08:09",
-        "progreso": 52
-    },
-    {
-        "canal": "starchannel.ar",
-        "evento": "Castle",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:42",
-        "progreso": 41
-    },
-    {
-        "canal": "studiouniversal.ar",
-        "evento": "Three Wisest Men",
-        "hora_inicio": "06:25",
-        "hora_fin": "08:00",
-        "progreso": 55
-    },
-    {
-        "canal": "sunchannel.ar",
-        "evento": "Taxi para...",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "tcm.ar",
-        "evento": "Plus One",
-        "hora_inicio": "06:48",
-        "hora_fin": "08:32",
-        "progreso": 28
-    },
-    {
-        "canal": "tectv.ar",
-        "evento": "TecTV",
-        "hora_inicio": "04:00",
-        "hora_fin": "08:00",
-        "progreso": 82
-    },
-    {
-        "canal": "teennick.ar",
-        "evento": "Channel No Longer Available",
-        "hora_inicio": "04:00",
-        "hora_fin": "08:00",
-        "progreso": 82
-    },
-    {
-        "canal": "telediario.ar",
-        "evento": "Bien temprano",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:30",
-        "progreso": 19
-    },
-    {
-        "canal": "telefe.ar",
-        "evento": "Buen Telefe",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:30",
-        "progreso": 11
-    },
-    {
-        "canal": "telefecórdoba.ar",
-        "evento": "Más que bien",
-        "hora_inicio": "07:00",
-        "hora_fin": "10:00",
-        "progreso": 9
-    },
-    {
-        "canal": "telefeinternacional.ar",
-        "evento": "Buen Telefe",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:30",
-        "progreso": 11
-    },
-    {
-        "canal": "teleferosario.ar",
-        "evento": "Buen Telefe",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "telefesantafe.ar",
-        "evento": "Buen Telefe",
-        "hora_inicio": "07:00",
-        "hora_fin": "09:00",
-        "progreso": 14
-    },
-    {
-        "canal": "telehit.ar",
-        "evento": "Dale Play",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "telehitmúsicaplus.ar",
-        "evento": "La calle suena plus",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "telemax.ar",
-        "evento": "Vida de campo",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "telesur.ar",
-        "evento": "Entre fronteras",
-        "hora_inicio": "07:05",
-        "hora_fin": "07:30",
-        "progreso": 49
-    },
-    {
-        "canal": "televisiónpública.ar",
-        "evento": "Canal 7 noticias",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "thegolfchannellatinoamerica.ar",
-        "evento": "Golf PGA Tour",
-        "hora_inicio": "06:00",
-        "hora_fin": "09:29",
-        "progreso": 37
-    },
-    {
-        "canal": "tierramia.ar",
-        "evento": "Programación Tierra Mía",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
-    },
-    {
-        "canal": "tierramíatv.ar",
-        "evento": "TierraMia TV",
-        "hora_inicio": "06:00",
-        "hora_fin": "09:00",
-        "progreso": 42
-    },
-    {
-        "canal": "tlc.ar",
-        "evento": "Mi gran boda gitana",
-        "hora_inicio": "06:58",
-        "hora_fin": "07:43",
+        "canal": "Bloomberg.ar",
+        "evento": "Bloomberg: The Close",
+        "hora_inicio": "17:00",
+        "hora_fin": "19:00",
         "progreso": 43
     },
     {
-        "canal": "tlclatinamericaenglish.ar",
-        "evento": "My Big Fat Fabulous Life",
-        "hora_inicio": "07:15",
-        "hora_fin": "08:00",
-        "progreso": 5
+        "canal": "C5N.ar",
+        "evento": "Argenzuela",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "progreso": 93
     },
     {
-        "canal": "tlnovelas.ar",
-        "evento": "El privilegio de amar",
-        "hora_inicio": "05:50",
-        "hora_fin": "07:20",
-        "progreso": 97
+        "canal": "Canal21.ar",
+        "evento": "Poliedro Latinoamericano",
+        "hora_inicio": "15:30",
+        "hora_fin": "18:00",
+        "progreso": 94
     },
     {
-        "canal": "tn.ar",
-        "evento": "TN de 6 a 10",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
+        "canal": "Canal26.ar",
+        "evento": "26 directo",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "progreso": 93
     },
     {
-        "canal": "tnt.ar",
-        "evento": "Hollywood One on One",
-        "hora_inicio": "07:13",
-        "hora_fin": "07:26",
-        "progreso": 33
+        "canal": "CanalDeLaCiudad.ar",
+        "evento": "Como estamos hoy",
+        "hora_inicio": "17:00",
+        "hora_fin": "20:00",
+        "progreso": 28
     },
     {
-        "canal": "tntnovelas.ar",
-        "evento": "El chico de oro",
-        "hora_inicio": "07:07",
-        "hora_fin": "08:17",
-        "progreso": 14
+        "canal": "CanalDeLaMusica.ar",
+        "evento": "Destacados latinos",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:00",
+        "progreso": 73
     },
     {
-        "canal": "tntseries.ar",
-        "evento": "CSI",
-        "hora_inicio": "06:45",
-        "hora_fin": "07:32",
+        "canal": "CanalRural.ar",
+        "evento": "Reggi y Cía. - Especial Fin de Año - Invernada y Cría.",
+        "hora_inicio": "14:00",
+        "hora_fin": "18:00",
+        "progreso": 96
+    },
+    {
+        "canal": "CartoonNetwork.ar",
+        "evento": "Submarine Jim",
+        "hora_inicio": "17:46",
+        "hora_fin": "17:58",
+        "progreso": 50
+    },
+    {
+        "canal": "CineAr.ar",
+        "evento": "Corazón de turco",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "progreso": 93
+    },
+    {
+        "canal": "Cinecanal.ar",
+        "evento": "Duro de matar",
+        "hora_inicio": "17:02",
+        "hora_fin": "19:42",
+        "progreso": 31
+    },
+    {
+        "canal": "Cinelatino.ar",
+        "evento": "Al fin y al cabo",
+        "hora_inicio": "17:10",
+        "hora_fin": "18:45",
+        "progreso": 44
+    },
+    {
+        "canal": "Cinemax(Sur).ar",
+        "evento": "Van Helsing, cazador de monstruos",
+        "hora_inicio": "15:34",
+        "hora_fin": "17:53",
+        "progreso": 99
+    },
+    {
+        "canal": "Cinemax.ar",
+        "evento": "Van Helsing, cazador de monstruos",
+        "hora_inicio": "17:43",
+        "hora_fin": "20:00",
+        "progreso": 6
+    },
+    {
+        "canal": "CiudadMagazine.ar",
+        "evento": "La familia Ingalls",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "CNN.ar",
+        "evento": "Amanpour",
+        "hora_inicio": "15:00",
+        "hora_fin": "06:00",
+        "progreso": 19
+    },
+    {
+        "canal": "CNNenEspanol.ar",
+        "evento": "La redacción",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "ComedyCentral.ar",
+        "evento": "Becker",
+        "hora_inicio": "17:50",
+        "hora_fin": "18:10",
+        "progreso": 10
+    },
+    {
+        "canal": "ConexionEducativa.ar",
+        "evento": "Conexión educativa",
+        "hora_inicio": "15:00",
+        "hora_fin": "18:00",
+        "progreso": 95
+    },
+    {
+        "canal": "ConstruirTV.ar",
+        "evento": "Desafíos en el CEP",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:30",
+        "progreso": 57
+    },
+    {
+        "canal": "CronicaTV.ar",
+        "evento": "Crónica central",
+        "hora_inicio": "17:30",
+        "hora_fin": "19:00",
+        "progreso": 24
+    },
+    {
+        "canal": "Discovery.ar",
+        "evento": "Supervivencia al desnudo: el último en pie",
+        "hora_inicio": "17:13",
+        "hora_fin": "18:52",
+        "progreso": 39
+    },
+    {
+        "canal": "DiscoveryChannel.ar",
+        "evento": "Supervivencia al desnudo: el último en pie",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:40",
+        "progreso": 52
+    },
+    {
+        "canal": "DiscoveryHomeAndHealth.ar",
+        "evento": "Un chef de otro nivel",
+        "hora_inicio": "17:18",
+        "hora_fin": "18:05",
+        "progreso": 72
+    },
+    {
+        "canal": "DiscoveryKids.ar",
+        "evento": "Winx Club: Vuelve la magia",
+        "hora_inicio": "17:37",
+        "hora_fin": "17:59",
         "progreso": 68
     },
     {
-        "canal": "tntsports.ar",
-        "evento": "Fútbol Argentino Primera División : Lanús vs. Banfield",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:50",
-        "progreso": 15
+        "canal": "DiscoveryTurbo.ar",
+        "evento": "Justin y Nick: supermecánicos",
+        "hora_inicio": "17:12",
+        "hora_fin": "17:58",
+        "progreso": 87
     },
     {
-        "canal": "tntsportspremium.ar",
-        "evento": "Fútbol Argentino Primera División",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:50",
-        "progreso": 15
+        "canal": "DisneyChannel.ar",
+        "evento": "Prodigiosa: las aventuras de Ladybug",
+        "hora_inicio": "17:34",
+        "hora_fin": "18:00",
+        "progreso": 69
     },
     {
-        "canal": "todonoticias.ar",
-        "evento": "TN de 6 a 10",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
+        "canal": "DisneyJunior.ar",
+        "evento": "Doctora Juguetes",
+        "hora_inicio": "17:29",
+        "hora_fin": "17:59",
+        "progreso": 77
     },
     {
-        "canal": "tooncast.ar",
-        "evento": "El campamento de Lazlo",
-        "hora_inicio": "07:09",
-        "hora_fin": "07:20",
-        "progreso": 76
+        "canal": "ElGarageTv.ar",
+        "evento": "Mundo móvil",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:00",
+        "progreso": 73
     },
     {
-        "canal": "tv5.ar",
-        "evento": "L'anneau",
-        "hora_inicio": "03:34",
-        "hora_fin": "07:24",
+        "canal": "ElGourmet.ar",
+        "evento": "Los favoritos de los Petersen en Mendoza",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:00",
+        "progreso": 73
+    },
+    {
+        "canal": "ELNueve.ar",
+        "evento": "Todo cocinado",
+        "hora_inicio": "17:00",
+        "hora_fin": "19:00",
+        "progreso": 43
+    },
+    {
+        "canal": "ELTrece.ar",
+        "evento": "Cuestión de peso",
+        "hora_inicio": "16:15",
+        "hora_fin": "18:15",
+        "progreso": 80
+    },
+    {
+        "canal": "Encuentro.ar",
+        "evento": "Ensamblados",
+        "hora_inicio": "17:45",
+        "hora_fin": "18:00",
+        "progreso": 47
+    },
+    {
+        "canal": "ESPN.ar",
+        "evento": "A 10 años de Argentina campeón de la Copa Davis",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:30",
+        "progreso": 36
+    },
+    {
+        "canal": "ESPN2.ar",
+        "evento": "Manchester Utd. vs. Nottingham Forest",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "ESPN4.ar",
+        "evento": "Lo mejor de los Grand Slams",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "ESPNPremium.ar",
+        "evento": "Fútbol Argentino Primera División : Aldosivi vs. Banfield",
+        "hora_inicio": "17:10",
+        "hora_fin": "19:00",
+        "progreso": 38
+    },
+    {
+        "canal": "ESPNSur.ar",
+        "evento": "SportsCenter",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:30",
+        "progreso": 36
+    },
+    {
+        "canal": "ESPNSur2.ar",
+        "evento": "Manchester United vs. Nottingham Forest",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "ESPNSur3.ar",
+        "evento": "Nueva Zelanda vs. Francia",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "progreso": 93
+    },
+    {
+        "canal": "ESPNSur4.ar",
+        "evento": "Espn Tenis",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "EuropaEuropa.ar",
+        "evento": "Una pura formalidad",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:05",
+        "progreso": 89
+    },
+    {
+        "canal": "EWTN.ar",
+        "evento": "Los caminos de Jesús",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:00",
+        "progreso": 73
+    },
+    {
+        "canal": "filmAndarts.ar",
+        "evento": "Fuerza mayor",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:05",
+        "progreso": 89
+    },
+    {
+        "canal": "FOX Sports",
+        "evento": "Southampton vs. West Ham Utd.",
+        "hora_inicio": "17:00",
+        "hora_fin": "19:00",
+        "progreso": 43
+    },
+    {
+        "canal": "FOXSports2.ar",
+        "evento": "La cocina del fútbol",
+        "hora_inicio": "16:30",
+        "hora_fin": "18:30",
+        "progreso": 68
+    },
+    {
+        "canal": "FOXSports3.ar",
+        "evento": "Marketing registrado",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "FOXSportsConoSur.ar",
+        "evento": "Aston Villa (Ing) vs. Paris Saint-Germain (Fra)",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "progreso": 93
+    },
+    {
+        "canal": "France24enEspanol.ar",
+        "evento": "Carrusel de las artes",
+        "hora_inicio": "17:45",
+        "hora_fin": "18:00",
+        "progreso": 47
+    },
+    {
+        "canal": "FX.ar",
+        "evento": "Duro de matar, la venganza",
+        "hora_inicio": "17:29",
+        "hora_fin": "20:05",
+        "progreso": 14
+    },
+    {
+        "canal": "GaliciaTV.ar",
+        "evento": "En xogo",
+        "hora_inicio": "17:30",
+        "hora_fin": "17:57",
+        "progreso": 81
+    },
+    {
+        "canal": "Golden.ar",
+        "evento": "No se aceptan devoluciones",
+        "hora_inicio": "16:36",
+        "hora_fin": "18:49",
+        "progreso": 57
+    },
+    {
+        "canal": "GoldenEdge.ar",
+        "evento": "Operación panda - Misión rescate",
+        "hora_inicio": "16:52",
+        "hora_fin": "18:38",
+        "progreso": 56
+    },
+    {
+        "canal": "GolfChannel.ar",
+        "evento": "Final Round",
+        "hora_inicio": "13:00",
+        "hora_fin": "18:00",
         "progreso": 97
     },
     {
-        "canal": "tv5latinamerica.ar",
-        "evento": "Télématin",
-        "hora_inicio": "06:30",
-        "hora_fin": "07:24",
-        "progreso": 87
+        "canal": "HAPSATV.ar",
+        "evento": "Turf en vivo - Palermo, San Isidro y La Plata",
+        "hora_inicio": "16:00",
+        "hora_fin": "20:00",
+        "progreso": 46
     },
     {
-        "canal": "tvchile.ar",
-        "evento": "24 AM",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:45",
+        "canal": "HBO.ar",
+        "evento": "Hechizo de amor: La magia continúa",
+        "hora_inicio": "15:47",
+        "hora_fin": "18:04",
+        "progreso": 91
+    },
+    {
+        "canal": "HBO2.ar",
+        "evento": "Spider-Man: Un nuevo día",
+        "hora_inicio": "17:15",
+        "hora_fin": "19:46",
+        "progreso": 24
+    },
+    {
+        "canal": "HBOFamily.ar",
+        "evento": "Volver al futuro III",
+        "hora_inicio": "16:42",
+        "hora_fin": "18:46",
+        "progreso": 56
+    },
+    {
+        "canal": "HBOMundi.ar",
+        "evento": "El caso de Richard Jewell",
+        "hora_inicio": "17:29",
+        "hora_fin": "19:44",
+        "progreso": 17
+    },
+    {
+        "canal": "HBOOeste.ar",
+        "evento": "El silbón",
+        "hora_inicio": "16:09",
+        "hora_fin": "17:55",
+        "progreso": 97
+    },
+    {
+        "canal": "HBOPlus(Panamericano).ar",
+        "evento": "El Hombre Araña",
+        "hora_inicio": "15:49",
+        "hora_fin": "17:53",
+        "progreso": 99
+    },
+    {
+        "canal": "HBOPlusEste.ar",
+        "evento": "El Hombre Araña",
+        "hora_inicio": "15:49",
+        "hora_fin": "17:53",
+        "progreso": 99
+    },
+    {
+        "canal": "HBOPop.ar",
+        "evento": "El gato con botas",
+        "hora_inicio": "16:36",
+        "hora_fin": "18:10",
+        "progreso": 80
+    },
+    {
+        "canal": "HBOSignature.ar",
+        "evento": "Juego de tronos",
+        "hora_inicio": "17:15",
+        "hora_fin": "18:10",
+        "progreso": 67
+    },
+    {
+        "canal": "HBOXtreme(Panamericano).ar",
+        "evento": "Te van a matar",
+        "hora_inicio": "16:27",
+        "hora_fin": "18:06",
+        "progreso": 85
+    },
+    {
+        "canal": "HBOXtreme.ar",
+        "evento": "Te van a matar",
+        "hora_inicio": "16:27",
+        "hora_fin": "18:06",
+        "progreso": 85
+    },
+    {
+        "canal": "HGTV.ar",
+        "evento": "Nuestro hogar en las Bahamas",
+        "hora_inicio": "17:49",
+        "hora_fin": "18:11",
+        "progreso": 14
+    },
+    {
+        "canal": "HispanTV.ar",
+        "evento": "HispanTV noticias",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:00",
         "progreso": 73
     },
     {
-        "canal": "tvchileinternacional.ar",
-        "evento": "24 AM",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:45",
-        "progreso": 73
-    },
-    {
-        "canal": "tvciudad.ar",
-        "evento": "Paseo animado",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "tve.ar",
-        "evento": "Mañaneros 360",
-        "hora_inicio": "06:35",
-        "hora_fin": "10:20",
-        "progreso": 18
-    },
-    {
-        "canal": "tveamericatelevisionespañola.ar",
-        "evento": "Mañaneros 360",
-        "hora_inicio": "06:35",
-        "hora_fin": "10:20",
-        "progreso": 18
-    },
-    {
-        "canal": "tveinternationalaméricalatine.ar",
-        "evento": "TVE Latin America",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
-    },
-    {
-        "canal": "tvglobo.ar",
-        "evento": "Fantástico",
-        "hora_inicio": "05:25",
-        "hora_fin": "08:05",
-        "progreso": 70
-    },
-    {
-        "canal": "tvn.ar",
-        "evento": "24 horas tu mañana",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:00",
-        "progreso": 64
-    },
-    {
-        "canal": "tvnacionaluruguay.ar",
-        "evento": "Canal 5 noticias",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "tvnchile.ar",
-        "evento": "24 AM",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:45",
-        "progreso": 73
-    },
-    {
-        "canal": "tvpública.ar",
-        "evento": "Canal 7 noticias",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
-    },
-    {
-        "canal": "tycsports.ar",
-        "evento": "Sportia",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:00",
-        "progreso": 64
-    },
-    {
-        "canal": "tycsports2.ar",
-        "evento": "TyC Sports 2",
-        "hora_inicio": "00:00",
-        "hora_fin": "12:00",
-        "progreso": 60
-    },
-    {
-        "canal": "ucltvunióncontinentallatinoamérica.ar",
-        "evento": "Autores en vivo",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:30",
-        "progreso": 19
-    },
-    {
-        "canal": "universalcinema.ar",
-        "evento": "Hollywood on Set",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
-        "progreso": 57
-    },
-    {
-        "canal": "universalcomedy.ar",
-        "evento": "Brooklyn Nine-Nine",
-        "hora_inicio": "06:55",
-        "hora_fin": "07:25",
-        "progreso": 74
-    },
-    {
-        "canal": "universalcrime.ar",
-        "evento": "Enterrados",
-        "hora_inicio": "06:50",
-        "hora_fin": "07:35",
-        "progreso": 60
-    },
-    {
-        "canal": "universallatinamer.ar",
-        "evento": "Canal no disponible",
-        "hora_inicio": "07:00",
-        "hora_fin": "11:00",
-        "progreso": 7
-    },
-    {
-        "canal": "universalpremiere.ar",
-        "evento": "House M.D.",
-        "hora_inicio": "06:45",
-        "hora_fin": "07:35",
-        "progreso": 64
-    },
-    {
-        "canal": "universalreality.ar",
-        "evento": "Bajo cubierta Mediterráneo",
-        "hora_inicio": "06:45",
-        "hora_fin": "07:30",
+        "canal": "History.ar",
+        "evento": "Grandes misterios de la historia",
+        "hora_inicio": "17:12",
+        "hora_fin": "18:08",
         "progreso": 71
     },
     {
-        "canal": "universaltv.ar",
-        "evento": "Policías de Chicago",
-        "hora_inicio": "06:50",
-        "hora_fin": "07:40",
+        "canal": "History2.ar",
+        "evento": "Apocalipsis ancestrales",
+        "hora_inicio": "16:56",
+        "hora_fin": "17:53",
+        "progreso": 98
+    },
+    {
+        "canal": "HolaTV.ar",
+        "evento": "La casa de subastas",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:30",
+        "progreso": 36
+    },
+    {
+        "canal": "HTV.ar",
+        "evento": "HTV",
+        "hora_inicio": "15:00",
+        "hora_fin": "02:00",
+        "progreso": 26
+    },
+    {
+        "canal": "InvestigationDiscovery.ar",
+        "evento": "Asesinatos en las redes sociales",
+        "hora_inicio": "17:39",
+        "hora_fin": "18:26",
+        "progreso": 27
+    },
+    {
+        "canal": "LasEstrellas.ar",
+        "evento": "El Chavo",
+        "hora_inicio": "16:10",
+        "hora_fin": "18:10",
+        "progreso": 85
+    },
+    {
+        "canal": "LN+.ar",
+        "evento": "+noticias",
+        "hora_inicio": "14:00",
+        "hora_fin": "18:00",
+        "progreso": 96
+    },
+    {
+        "canal": "MasChic.ar",
+        "evento": "Lodge 49",
+        "hora_inicio": "17:25",
+        "hora_fin": "18:15",
         "progreso": 54
     },
     {
-        "canal": "univision.ar",
-        "evento": "Maratón Morir en Martes - Final",
-        "hora_inicio": "06:00",
-        "hora_fin": "08:00",
-        "progreso": 64
+        "canal": "Metro.ar",
+        "evento": "Espacio & Confort",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:00",
+        "progreso": 73
     },
     {
-        "canal": "uruguaynaturaltv.ar",
-        "evento": "Uruguay Natural TV",
-        "hora_inicio": "04:00",
-        "hora_fin": "08:00",
-        "progreso": 82
+        "canal": "MTV.ar",
+        "evento": "Ink Master",
+        "hora_inicio": "17:35",
+        "hora_fin": "18:20",
+        "progreso": 38
     },
     {
-        "canal": "usa.ar",
-        "evento": "Blue Bloods",
-        "hora_inicio": "06:45",
-        "hora_fin": "07:30",
-        "progreso": 71
+        "canal": "Musictop.ar",
+        "evento": "MusicTop",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
     },
     {
-        "canal": "venus.ar",
-        "evento": "Oil-Soaked Lesbian Massages 2",
-        "hora_inicio": "06:00",
-        "hora_fin": "07:28",
-        "progreso": 87
+        "canal": "NationalGeographic.ar",
+        "evento": "Secreto en los océanos",
+        "hora_inicio": "16:54",
+        "hora_fin": "17:58",
+        "progreso": 90
     },
     {
-        "canal": "vh1mexico.ar",
-        "evento": "Canal no disponible",
-        "hora_inicio": "06:00",
-        "hora_fin": "10:00",
-        "progreso": 32
+        "canal": "NBATV.ar",
+        "evento": "NBA Shot Clock: Games of the Night",
+        "hora_inicio": "17:00",
+        "hora_fin": "19:00",
+        "progreso": 43
     },
     {
-        "canal": "volver.ar",
-        "evento": "Nano",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:00",
-        "progreso": 28
+        "canal": "NetTV.ar",
+        "evento": "La piloto",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "progreso": 93
     },
     {
-        "canal": "vtv.ar",
-        "evento": "Sin piedad",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:30",
-        "progreso": 19
+        "canal": "NickJr..ar",
+        "evento": "Blaze y los Monster Machines",
+        "hora_inicio": "17:50",
+        "hora_fin": "18:15",
+        "progreso": 8
     },
     {
-        "canal": "warnerchannel.ar",
-        "evento": "Hollywood One on One",
-        "hora_inicio": "07:13",
-        "hora_fin": "07:22",
-        "progreso": 48
+        "canal": "Pakapaka.ar",
+        "evento": "Inteligencia animal",
+        "hora_inicio": "17:45",
+        "hora_fin": "18:00",
+        "progreso": 47
     },
     {
-        "canal": "warnertv.ar",
-        "evento": "Blade II, cazador de vampiros",
-        "hora_inicio": "07:08",
-        "hora_fin": "09:10",
-        "progreso": 7
+        "canal": "Pasiones.ar",
+        "evento": "Tres hermanas",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
     },
     {
-        "canal": "wobi.ar",
-        "evento": "Ad Factory",
-        "hora_inicio": "07:00",
-        "hora_fin": "07:30",
+        "canal": "PenthouseGold.ar",
+        "evento": "Carnal y perverso",
+        "hora_inicio": "17:46",
+        "hora_fin": "19:28",
+        "progreso": 5
+    },
+    {
+        "canal": "Playboy.ar",
+        "evento": "Nino Dolce Hotel",
+        "hora_inicio": "17:49",
+        "hora_fin": "18:12",
+        "progreso": 13
+    },
+    {
+        "canal": "Quiero.ar",
+        "evento": "Lo que quiero",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "progreso": 93
+    },
+    {
+        "canal": "RaiItalia.ar",
+        "evento": "È sempre mezzogiorno",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:15",
+        "progreso": 69
+    },
+    {
+        "canal": "RussiaToday.ar",
+        "evento": "Zoom+",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:00",
+        "progreso": 73
+    },
+    {
+        "canal": "Sony.ar",
+        "evento": "Robin Hood, príncipe de los ladrones",
+        "hora_inicio": "16:50",
+        "hora_fin": "19:30",
+        "progreso": 38
+    },
+    {
+        "canal": "Space.ar",
+        "evento": "El Rey Escorpión",
+        "hora_inicio": "16:19",
+        "hora_fin": "17:59",
+        "progreso": 93
+    },
+    {
+        "canal": "StarChannel.ar",
+        "evento": "El último duelo",
+        "hora_inicio": "16:06",
+        "hora_fin": "19:11",
         "progreso": 57
     },
     {
-        "canal": "xtsyspanish.ar",
-        "evento": "Grupo con traviesas por atrás",
-        "hora_inicio": "07:00",
-        "hora_fin": "08:30",
-        "progreso": 19
+        "canal": "StudioUniversal.ar",
+        "evento": "La casa navideña",
+        "hora_inicio": "16:45",
+        "hora_fin": "18:30",
+        "progreso": 63
     },
     {
-        "canal": "zoomoo.ar",
-        "evento": "Contando con Paula",
-        "hora_inicio": "07:15",
-        "hora_fin": "07:30",
-        "progreso": 15
+        "canal": "TCM.ar",
+        "evento": "Europe Raiders",
+        "hora_inicio": "16:24",
+        "hora_fin": "18:12",
+        "progreso": 81
+    },
+    {
+        "canal": "TECtv.ar",
+        "evento": "TecTV",
+        "hora_inicio": "16:00",
+        "hora_fin": "20:00",
+        "progreso": 46
+    },
+    {
+        "canal": "Telediario.ar",
+        "evento": "Resumen de noticias",
+        "hora_inicio": "15:45",
+        "hora_fin": "19:00",
+        "progreso": 65
+    },
+    {
+        "canal": "Telefe.ar",
+        "evento": "Doctor Milagro",
+        "hora_inicio": "17:15",
+        "hora_fin": "18:45",
+        "progreso": 41
+    },
+    {
+        "canal": "TelefeCordoba.ar",
+        "evento": "Doctor Milagro",
+        "hora_inicio": "17:15",
+        "hora_fin": "18:45",
+        "progreso": 41
+    },
+    {
+        "canal": "TelefeRosario.ar",
+        "evento": "Avenida Brasil",
+        "hora_inicio": "17:45",
+        "hora_fin": "20:00",
+        "progreso": 5
+    },
+    {
+        "canal": "TelefeSantaFe.ar",
+        "evento": "Doctor Milagro",
+        "hora_inicio": "17:15",
+        "hora_fin": "18:45",
+        "progreso": 41
+    },
+    {
+        "canal": "Telehit.ar",
+        "evento": "Mood: Perreo",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:00",
+        "progreso": 73
+    },
+    {
+        "canal": "Telemax.ar",
+        "evento": "Raíces salteñas",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "teleSUR.ar",
+        "evento": "Telesur Noticias",
+        "hora_inicio": "17:30",
+        "hora_fin": "18:00",
+        "progreso": 73
+    },
+    {
+        "canal": "TelevisionPublica.ar",
+        "evento": "Iluminadas",
+        "hora_inicio": "17:00",
+        "hora_fin": "19:00",
+        "progreso": 43
+    },
+    {
+        "canal": "TierraMiaTV.ar",
+        "evento": "TierraMia TV",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "TLC.ar",
+        "evento": "Mi gran boda gitana",
+        "hora_inicio": "17:48",
+        "hora_fin": "18:35",
+        "progreso": 8
+    },
+    {
+        "canal": "TLNovelas.ar",
+        "evento": "La fea más bella",
+        "hora_inicio": "17:05",
+        "hora_fin": "18:45",
+        "progreso": 47
+    },
+    {
+        "canal": "TN.ar",
+        "evento": "Está pasando",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "TNT.ar",
+        "evento": "Como si fuera la primera vez",
+        "hora_inicio": "16:38",
+        "hora_fin": "18:28",
+        "progreso": 67
+    },
+    {
+        "canal": "TNTSeries.ar",
+        "evento": "CSI",
+        "hora_inicio": "17:32",
+        "hora_fin": "18:24",
+        "progreso": 38
+    },
+    {
+        "canal": "TNTSports.ar",
+        "evento": "Fútbol Argentino Primera División : Rosario Central vs. Newell's",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:50",
+        "progreso": 47
+    },
+    {
+        "canal": "Tooncast.ar",
+        "evento": "Hermano de Jorel",
+        "hora_inicio": "17:41",
+        "hora_fin": "17:53",
+        "progreso": 92
+    },
+    {
+        "canal": "TV5.ar",
+        "evento": "À vous de voir",
+        "hora_inicio": "16:33",
+        "hora_fin": "19:00",
+        "progreso": 53
+    },
+    {
+        "canal": "TVCiudad.ar",
+        "evento": "Paseo animado",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "TVE.ar",
+        "evento": "Cifras y letras",
+        "hora_inicio": "17:45",
+        "hora_fin": "18:15",
+        "progreso": 23
+    },
+    {
+        "canal": "TVGlobo.ar",
+        "evento": "Dulce ambición",
+        "hora_inicio": "17:50",
+        "hora_fin": "18:55",
+        "progreso": 3
+    },
+    {
+        "canal": "TVNacionalUruguay.ar",
+        "evento": "Como estamos hoy",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:30",
+        "progreso": 57
+    },
+    {
+        "canal": "TVNCHILE.ar",
+        "evento": "El mediodía",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "progreso": 93
+    },
+    {
+        "canal": "TVPublica.ar",
+        "evento": "Iluminadas",
+        "hora_inicio": "17:00",
+        "hora_fin": "19:00",
+        "progreso": 43
+    },
+    {
+        "canal": "TyCSports.ar",
+        "evento": "Argentina vs. Austria",
+        "hora_inicio": "16:00",
+        "hora_fin": "18:00",
+        "progreso": 93
+    },
+    {
+        "canal": "TyCSports2.ar",
+        "evento": "TyC Sports 2",
+        "hora_inicio": "12:00",
+        "hora_fin": "00:00",
+        "progreso": 48
+    },
+    {
+        "canal": "UniversalTV.ar",
+        "evento": "Policías de Chicago",
+        "hora_inicio": "17:40",
+        "hora_fin": "18:30",
+        "progreso": 24
+    },
+    {
+        "canal": "UruguayNaturalTV.ar",
+        "evento": "Uruguay Natural TV",
+        "hora_inicio": "16:00",
+        "hora_fin": "20:00",
+        "progreso": 46
+    },
+    {
+        "canal": "Venus.ar",
+        "evento": "Lithe Masseuses Worship Big Rods",
+        "hora_inicio": "17:47",
+        "hora_fin": "19:15",
+        "progreso": 5
+    },
+    {
+        "canal": "Volver.ar",
+        "evento": "Nano",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:00",
+        "progreso": 86
+    },
+    {
+        "canal": "VTV.ar",
+        "evento": "Sin piedad",
+        "hora_inicio": "17:00",
+        "hora_fin": "18:30",
+        "progreso": 57
+    },
+    {
+        "canal": "WarnerChannel.ar",
+        "evento": "Angry Birds, la película",
+        "hora_inicio": "16:29",
+        "hora_fin": "18:18",
+        "progreso": 76
+    },
+    {
+        "canal": "ZooMoo.ar",
+        "evento": "ZooMoo tiene cerebro",
+        "hora_inicio": "17:45",
+        "hora_fin": "18:00",
+        "progreso": 47
     }
 ]
